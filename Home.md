@@ -1,7 +1,7 @@
 Welcome to the web-admin-wiki wiki!
 
 * engine
-  * $GLOBALs["args"]
+  * <a href='../$GLOBALS["args"]'>$GLOBALS["args"]</a>
 * [[site]]
   * [[siteinfo.json]]
 * [[launch.json]]
