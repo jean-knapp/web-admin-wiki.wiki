@@ -1,7 +1,9 @@
 Welcome to the web-admin-wiki wiki!
 
 * engine
-  * <a href='$GLOBALS["args"]'>$GLOBALS["args"]</a>
+  * [[args]]
+  * [[utilities]]
+    * [[mail]]
 * [[site]]
   * [[siteinfo.json]]
   * [[content]]
