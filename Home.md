@@ -1,3 +1,5 @@
 Welcome to the web-admin-wiki wiki!
 
-[[siteinfo.json]]
+* [[site]]
+  * [[siteinfo.json]]
+* [[launch.json]]
