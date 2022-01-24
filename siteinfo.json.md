@@ -34,13 +34,13 @@ The database port.
 Contains the layout file names. If the parameter isn't set, it will use the default layout-main files, or whatever is in the [[page.json]] file.
 
   * **css**<br/>
-The name of the css layout file, with no extension, under /layout. If the parameter isn't set, it will use layout-main-css, or whatever is in the [[page.json]] file.
+The name of the [[CSS Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-css, or whatever is in the [[page.json]] file.
 
   * **body**<br/>
-The name of the body layout file, with no extension, under /layout. If the parameter isn't set, it will use layout-main-body, or whatever is in the [[page.json]] file.
+The name of the [[Body Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-body, or whatever is in the [[page.json]] file.
 
   * **js**<br/>
-The name of the js layout file, with no extension, under /layout. If the parameter isn't set, it will use layout-main-js, or whatever is in the [[page.json]] file.
+The name of the [[JS Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-js, or whatever is in the [[page.json]] file.
 
 ## Example file
 ```
