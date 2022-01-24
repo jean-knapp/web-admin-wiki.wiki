@@ -1,0 +1,1 @@
+A site is any folder with a trailing underscore (_) in the root directory that contains a valid [[siteinfo.json]] file.
