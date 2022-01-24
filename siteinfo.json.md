@@ -1,4 +1,4 @@
-This file contains the textual data for the site.
+This file contains the textual data for the [[site]].
 
 ## Parameters
 
