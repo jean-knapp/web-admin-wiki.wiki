@@ -13,4 +13,5 @@ Welcome to the web-admin-wiki wiki!
     * [[CSS Layout File]]
     * [[Body Layout File]]
     * [[JS Layout File]]
+  * [[resources]]
 * [[launch.json]]
