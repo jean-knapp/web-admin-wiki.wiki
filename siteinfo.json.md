@@ -1,5 +1,3 @@
-# siteinfo.json
-
 This file contains the textual data for the site.
 
 ## Contents
