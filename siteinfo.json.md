@@ -1,6 +1,6 @@
 This file contains the textual data for the site.
 
-## Contents
+## Parameters
 
 * **title**<br/>
 The site name to be displayed on the top bar, favorite links, etc.
@@ -8,7 +8,7 @@ The site name to be displayed on the top bar, favorite links, etc.
 * **url**<br/>
 The root url of the site. For servers with multiple sites, add the folder name as the first argument. The **url** should have a trailing slash.
 
-* **engine_relative_dir**<br/>
+* **engine_relative_dir** _(optional)_<br/>
 The directory of the engine folder, relative to the **url**. For single sites, the string should be empty. For multiple sites, it should be relative to the site folder ("../").
 
 * **sql**<br/>
