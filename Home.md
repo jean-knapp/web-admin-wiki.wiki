@@ -1,5 +1,6 @@
 Welcome to the web-admin-wiki wiki!
 
+# web-admin
 * engine
   * [[args]]
   * [[utilities]]
@@ -17,3 +18,6 @@ Welcome to the web-admin-wiki wiki!
     * [[JS Layout File]]
   * [[resources]]
 * [[launch.json]]
+
+# Misc
+[[Setting up a Web Server]]
