@@ -8,3 +8,38 @@ Access the [[Google Cloud Platform Console|https://console.cloud.google.com/]]
 
 On the top left corner, at the toolbar, create a new project.
 
+# Upgrade to PHP 8.0
+
+## Add PPA for PHP 8.0
+
+```
+sudo apt install software-properties-common
+sudo add-apt-repository ppa:ondrej/php
+sudo apt update
+```
+
+## Install PHP 8.0 for Apache
+
+```
+sudo apt install php8.0
+```
+
+## Install PHP 8.0 Extensions
+
+```
+sudo apt install php8.0-common php8.0-mysql php8.0-xml php8.0-xmlrpc php8.0-curl php8.0-gd php8.0-imagick php8.0-cli php8.0-dev php8.0-imap php8.0-mbstring php8.0-opcache php8.0-soap php8.0-zip php8.0-intl -y
+```
+
+## Check PHP version
+
+```
+php -v
+```
+
+## Enable PHP 8.0 for Apache
+
+```
+sudo a2dismod php7.4
+sudo a2enmod php8.0
+sudo service apache2 restart
+```
