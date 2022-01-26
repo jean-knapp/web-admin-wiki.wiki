@@ -43,3 +43,27 @@ sudo a2dismod php7.4
 sudo a2enmod php8.0
 sudo service apache2 restart
 ```
+
+# Allow external access to MySql
+
+```
+sudo su
+nano /etc/mysql/my.cnf
+```
+
+Change the following to:
+
+```
+bind-address = 0.0.0.0
+```
+
+```
+#skip-networking
+```
+Alternatively, if skip-networking is not available in the file, execute the following:
+
+```
+sudo service mysql stop
+sudo mysqld_safe --skip_networking=0
+sudo service mysql start
+```
