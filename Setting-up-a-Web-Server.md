@@ -141,6 +141,11 @@ sudo apt-get install python-certbot-apache -t stretch-backports
 sudo certbot --authenticator webroot --installer apache
 ```
 
+## Reinstall or add other domains
+```
+certbot --expand -d example.com -d example2.ocm -d example3.com ... -d example-n.com
+```
+
 # Allow external access to MySql
 
 ## Setup a Firewall rule
