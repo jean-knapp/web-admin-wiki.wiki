@@ -98,10 +98,12 @@ Expand networking and, under External IP, add a Static IP address.
 
 Create the following Custom Records in your Domain provider:
 
+## Record 1
 * Host name: example.com
 * Type: A
 * Data: STATIC_EXTERNAL_IP_ADDRESS
 
+## Record 2
 * Host name: www
 * Type: CNAME
 * Data: example.com.
