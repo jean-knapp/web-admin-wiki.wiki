@@ -44,6 +44,42 @@ sudo a2enmod php8.0
 sudo service apache2 restart
 ```
 
+# Fix error 500 in phpmyadmin
+
+Using PHP 8.0 may give the following error:
+`Error in processing request
+Error code: 500
+Error text: Internal Server Error (rejected)
+It seems that the connection to server has been lost. Please check your network connectivity and server status.`
+
+## Download an up-to-date phpMyAdmin
+
+```
+apt --yes install php-mbstring php8.0-gettext
+apt --yes purge phpmyadmin
+rm -rf /usr/share/phpmyadmin
+mkdir /usr/share/phpmyadmin
+cd /tmp
+wget https://files.phpmyadmin.net/phpMyAdmin/5.1.2/phpMyAdmin-5.1.2-all-languages.zip
+unzip /tmp/phpMyAdmin-5.1.2-all-languages.zip
+cp -a /tmp/phpMyAdmin-5.1.2-all-languages/* /usr/share/phpmyadmin
+rm -rf /tmp/phpMyAdmin-5.1.2-all-languages.zip
+rm -rf /tmp/phpMyAdmin-5.1.2-all-languages/
+```
+
+## Delete the old phpMyAdmin version
+
+```
+rm -rf /opt/c2d/downloads/phpmyadmin
+rm /var/www/html/phpmyadmin
+```
+
+## Create a symlink for the new phpMyAdmin version
+
+```
+ln -s /usr/share/phpmyadmin /var/www/html/phpmyadmin
+```
+
 # Set a Static External IP address
 
 On Google Cloud, navigate to Compute Engine > VM Instances.
