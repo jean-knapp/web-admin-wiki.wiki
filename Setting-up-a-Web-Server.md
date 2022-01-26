@@ -60,7 +60,11 @@ Protocols and ports: tcp 3306
 
 Access the phpmyadmin.
 
+Navigate to User Accounts and add a new user account with the following parameters:
 
+Host name: %
+
+Global privileges: Data (SELECT, INSERT, UPDATE, DELETE, FILE)
 
 ## Configure MySql
 
