@@ -44,6 +44,12 @@ sudo a2enmod php8.1
 sudo service apache2 restart
 ```
 
+## Uninstall the old php version
+
+```
+sudo apt-get purge php7.*
+```
+
 # Fix error 500 in phpmyadmin
 
 Using PHP 8.1 may give the following error:
