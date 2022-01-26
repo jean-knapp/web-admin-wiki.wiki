@@ -108,6 +108,39 @@ Create the following Custom Records in your Domain provider:
 * Type: CNAME
 * Data: example.com.
 
+# Install SSL Certificates
+
+## Enable HTTPS for Google Cloud VM
+
+Open Google Compute Engine Instance and Select Edit to enable HTTPS traffic.
+
+This will create firewall rule to open port 443 on compute instance and facilitate serving of HTTPS request after certificate installation.
+
+## SSH Google Cloud VM
+
+SSH to cloud vm from from your local machine.
+
+## Backup Apache Configuration Files
+
+```
+mkdir /tmp/apache_config_backup/
+cp -r /etc/apache2/* /tmp/apache_config_backup/
+```
+
+## Install Certbot Client
+
+We have created VM instance with Debian OS and will use following commands to install certbot client. However if you have some other OS for your VM then please follow instructions at https://certbot.eff.org to install certbot. 
+
+```
+sudo apt-get install python-certbot-apache -t stretch-backports
+```
+
+## Install Certificates with Certbot for Apache
+
+```
+sudo certbot --authenticator webroot --installer apache
+```
+
 # Allow external access to MySql
 
 ## Setup a Firewall rule
