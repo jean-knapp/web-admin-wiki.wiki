@@ -137,6 +137,8 @@ sudo apt-get install python-certbot-apache -t stretch-backports
 
 ## Install Certificates with Certbot for Apache
 
+Make sure no .htaccess in the root dir is redirecting the domains to another directory.
+
 ```
 sudo certbot --authenticator webroot --installer apache
 ```
