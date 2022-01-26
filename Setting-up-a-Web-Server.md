@@ -44,6 +44,14 @@ sudo a2enmod php8.0
 sudo service apache2 restart
 ```
 
+# Set a Static External IP address
+
+On Google Cloud, navigate to Compute Engine > VM Instances.
+
+Edit the VM Instance.
+
+Expand networking and, under External IP, add a Static IP address.
+
 # Allow external access to MySql
 
 ## Setup a Firewall rule
