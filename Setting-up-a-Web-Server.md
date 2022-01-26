@@ -46,6 +46,24 @@ sudo service apache2 restart
 
 # Allow external access to MySql
 
+## Setup a Firewall rule
+
+On Google Cloud, on the side menu, navigate to Networking > VPK Network > Firewall.
+
+Create a new Firewall rule with the following parameters:
+
+Targets: All instances in the network
+Source IPv4 ranges: 0.0.0.0/0
+Protocols and ports: tcp 3306
+
+## Create an user account in MySql
+
+Access the phpmyadmin.
+
+
+
+## Configure MySql
+
 ```
 sudo su
 nano /etc/mysql/my.cnf
