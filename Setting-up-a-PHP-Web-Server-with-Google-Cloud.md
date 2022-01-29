@@ -253,3 +253,13 @@ Navigate to /var/www/html/
 ## Setup permissions to write to /var/www/html/
 
 _TODO_
+
+# Fix MySQL Error 1364: Field doesn't have a default values
+
+```
+sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf
+```
+
+After [mysqld] add this line: 
+
+```sql_mode = 'NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION'```
