@@ -42,6 +42,12 @@ The name of the [[Body Layout File]], with no extension, under /layout. If the p
   * **js** _(optional)_<br/>
 The name of the [[JS Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-js.
 
+* **styles** _(optional)_<br/>
+Lists css files to be loaded on all pages.
+
+* **scripts** _(optional)_<br/>
+Lists js files to be loaded on all pages.
+
 ## Example file
 ```
 {
@@ -58,6 +64,17 @@ The name of the [[JS Layout File]], with no extension, under /layout. If the par
 		"css": "layout-header-only-css",
 		"body": "layout-header-only-body",
 		"js": "layout-header-only-js"
+	},
+	"styles": {
+		"style1.css",
+		"style2.css",
+		"style3.css"
+	},
+	"scripts": {
+		"script1.js",
+		"script2.js",
+		"script3.js"
 	}
+
 }
 ```
