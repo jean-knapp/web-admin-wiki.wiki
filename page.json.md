@@ -20,3 +20,24 @@ Lists css files to be loaded on this page.
 
 * **scripts** _(optional)_<br/>
 Lists js files to be loaded on this page.
+
+## Example file
+```
+{
+	"layout": {
+		"css": "layout-header-only-css",
+		"body": "layout-header-only-body",
+		"js": "layout-header-only-js"
+	},
+	"styles": [
+		"style1.css",
+		"style2.css",
+		"style3.css"
+	],
+	"scripts": [
+		"script1.js",
+		"script2.js",
+		"script3.js"
+	]
+}
+```
