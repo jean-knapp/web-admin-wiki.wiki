@@ -65,16 +65,16 @@ Lists js files to be loaded on all pages.
 		"body": "layout-header-only-body",
 		"js": "layout-header-only-js"
 	},
-	"styles": {
+	"styles": [
 		"style1.css",
 		"style2.css",
 		"style3.css"
-	},
-	"scripts": {
+	],
+	"scripts": [
 		"script1.js",
 		"script2.js",
 		"script3.js"
-	}
+	]
 
 }
 ```
