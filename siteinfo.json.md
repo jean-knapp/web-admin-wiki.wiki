@@ -31,34 +31,16 @@ The database port.
 
 
 * **layout** _(optional)_<br/>
-Contains the layout file names. If the parameter isn't set, it will use the default layout-main files, or whatever is in the [[page.json]] file.
+Contains the layout file names. These are the layout files used globally. These are overwritten by parameters set in a [[page.json]]. If the parameter isn't set, it will use the default layout-main files.
 
   * **css** _(optional)_<br/>
-The name of the [[CSS Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-css, or whatever is in the [[page.json]] file.
+The name of the [[CSS Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-css.
 
   * **body** _(optional)_<br/>
-The name of the [[Body Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-body, or whatever is in the [[page.json]] file.
+The name of the [[Body Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-body.
 
   * **js** _(optional)_<br/>
-The name of the [[JS Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-js, or whatever is in the [[page.json]] file.
-
-* **smtp** _(optional)_<br/>
-Contains the data to use the [[mail]] utility.
-
-  * **hostname**<br/>
-The url of the mail SMTP server.
-
-  * **username**<br/>
-The SMTP email.
-
-  * **password**<br/>
-The SMTP password.
-
-  * **secure**<br/>
-The SMTP security (tls, ssl, etc).
-
-  * **port**<br/>
-The SMTP port.
+The name of the [[JS Layout File]], with no extension, under /layout. If the parameter isn't set, it will use layout-main-js.
 
 ## Example file
 ```
@@ -76,13 +58,6 @@ The SMTP port.
 		"css": "layout-header-only-css",
 		"body": "layout-header-only-body",
 		"js": "layout-header-only-js"
-	},
-	"smtp": {
-		"host": "smtp.umbler.com",
-		"username": "root",
-		"password": "",
-		"secure": "tls",
-		"port": 587
-	},
+	}
 }
 ```
