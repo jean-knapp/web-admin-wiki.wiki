@@ -278,6 +278,9 @@ sudo apt-get install postfix
 During the installation process, you will be asked to choose a general type of mail configuration. Select "Internet Site", and enter your fully qualified domain name (FQDN) when prompted.
 
 Edit the Postfix configuration file /etc/postfix/main.cf and make the following changes:
+```
+sudo nano /etc/postfix/main.cf
+```
 
 ```
 # Set the hostname of your machine
