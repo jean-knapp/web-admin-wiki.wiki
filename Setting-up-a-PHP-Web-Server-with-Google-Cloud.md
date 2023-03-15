@@ -265,3 +265,70 @@ After [mysqld] add this line:
 ```
 sql_mode = 'NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION'
 ```
+
+# Set up a send mail server
+
+Install an SMTP server such as Postfix or Exim. In this example, we will use Postfix.
+
+```
+sudo apt-get update
+sudo apt-get install postfix
+```
+
+During the installation process, you will be asked to choose a general type of mail configuration. Select "Internet Site", and enter your fully qualified domain name (FQDN) when prompted.
+
+Edit the Postfix configuration file /etc/postfix/main.cf and make the following changes:
+
+```
+# Set the hostname of your machine
+myhostname = yourdomain.com
+
+# Set the domain name of your machine
+mydomain = yourdomain.com
+
+# Set the relayhost to your own SMTP server
+relayhost = your-smtp-server-hostname-or-ip-address
+
+# Enable SMTP authentication
+smtp_sasl_auth_enable = yes
+
+# Set the username and password for your SMTP server
+smtp_sasl_password_maps = hash:/etc/postfix/sasl_passwd
+smtp_sasl_security_options = noanonymous
+
+# Enable TLS encryption
+smtp_tls_security_level = encrypt
+smtp_tls_CAfile = /etc/ssl/certs/ca-certificates.crt
+smtp_tls_session_cache_database = btree:${data_directory}/smtp_scache
+```
+
+Create the /etc/postfix/sasl_passwd file and add the following line:
+```
+your-smtp-server-hostname-or-ip-address    your-smtp-server-username:your-smtp-server-password
+```
+
+Replace your-smtp-server-hostname-or-ip-address, your-smtp-server-username, and your-smtp-server-password with your SMTP server's information.
+
+Hash the sasl_passwd file using the following command:
+```
+sudo postmap /etc/postfix/sasl_passwd
+```
+
+Restart Postfix to apply the changes:
+```
+sudo systemctl restart postfix
+```
+
+Open the necessary firewall ports (e.g. port 25 for SMTP) to allow incoming and outgoing mail traffic.
+```
+sudo ufw allow 25
+```
+
+Note: Make sure that your ISP allows outgoing SMTP traffic on port 25. If not, use a different port instead.
+
+Test your SMTP server by sending a test email:
+```
+echo "This is a test email." | mail -s "Test email" recipient-email-address
+```
+
+Replace recipient-email-address with the email address you want to send the test email to.
