@@ -27,9 +27,9 @@ Set the following parameters:
 
 Click **Deploy**.
 
-# Upgrade to PHP 8.1
+# Upgrade to PHP 8.2
 
-## Add PPA for PHP 8.1
+## Add PPA for PHP 8.2
 
 ```
 sudo apt install software-properties-common
@@ -37,16 +37,16 @@ sudo add-apt-repository ppa:ondrej/php
 sudo apt update
 ```
 
-## Install PHP 8.1 for Apache
+## Install PHP 8.2 for Apache
 
 ```
-sudo apt install php8.1
+sudo apt install php8.2
 ```
 
-## Install PHP 8.1 Extensions
+## Install PHP 8.2 Extensions
 
 ```
-sudo apt install php8.1-common php8.1-mysql php8.1-xml php8.1-xmlrpc php8.1-curl php8.1-gd php8.1-imagick php8.1-cli php8.1-dev php8.1-imap php8.1-mbstring php8.1-opcache php8.1-soap php8.1-zip php8.1-intl -y
+sudo apt install php8.2-common php8.2-mysql php8.2-xml php8.2-xmlrpc php8.2-curl php8.2-gd php8.2-imagick php8.2-cli php8.2-dev php8.2-imap php8.2-mbstring php8.2-opcache php8.2-soap php8.2-zip php8.2-intl -y
 ```
 
 ## Check PHP version
@@ -55,11 +55,11 @@ sudo apt install php8.1-common php8.1-mysql php8.1-xml php8.1-xmlrpc php8.1-curl
 php -v
 ```
 
-## Enable PHP 8.1 for Apache
+## Enable PHP 8.2 for Apache
 
 ```
 sudo a2dismod php7.4
-sudo a2enmod php8.1
+sudo a2enmod php8.2
 sudo service apache2 restart
 ```
 
@@ -71,7 +71,7 @@ sudo apt-get purge php7.*
 
 # Fix error 500 in phpmyadmin
 
-Using PHP 8.1 may give the following error:
+Using PHP 8.2 may give the following error:
 `Error in processing request
 Error code: 500
 Error text: Internal Server Error (rejected)
@@ -80,7 +80,7 @@ It seems that the connection to server has been lost. Please check your network 
 ## Download an up-to-date phpMyAdmin
 
 ```
-apt --yes install php-mbstring php8.1-gettext
+apt --yes install php-mbstring php8.2-gettext
 apt --yes purge phpmyadmin
 rm -rf /usr/share/phpmyadmin
 mkdir /usr/share/phpmyadmin
