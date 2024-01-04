@@ -346,6 +346,11 @@ sudo nano /etc/php/8.2/apache2/php.ini
 Press CTRL+W and search for upload_max_filesize.
 
 Edit the value, press CTRL+O to save the file and CTRL+X to close.
+```
+; Maximum allowed size for uploaded files.
+; https://php.net/upload-max-filesize
+upload_max_filesize=128M
+```
 
 Restart apache to apply the changes:
 ```
