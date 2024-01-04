@@ -335,3 +335,19 @@ echo "This is a test email." | mail -s "Test email" recipient-email-address
 ```
 
 Replace recipient-email-address with the email address you want to send the test email to.
+
+# Change upload_max_filesize
+
+Open the php.ini in nano:
+```
+sudo nano /etc/php/8.2/apache2/php.ini
+```
+
+Press CTRL+W and search for upload_max_filesize.
+
+Edit the value, press CTRL+O to save the file and CTRL+X to close.
+
+Restart apache to apply the changes:
+```
+sudo service apache2 restart
+```
