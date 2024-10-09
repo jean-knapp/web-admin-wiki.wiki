@@ -252,7 +252,7 @@ Navigate to /var/www/html/
 
 ## Setup permissions to write to /var/www/html/
 
-_TODO_
+sudo chown -R rsa-key-20220124 /var/www/html/
 
 # Fix MySQL Error 1364: Field doesn't have a default values
 
