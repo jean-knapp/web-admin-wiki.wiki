@@ -356,3 +356,86 @@ Restart apache to apply the changes:
 ```
 sudo service apache2 restart
 ```
+
+# Set Up Python, Flask, and Virtual Environment
+
+This section will guide you through setting up Python and Flask, creating necessary directories, and managing your Flask app inside a virtual environment.
+
+## Install Python 3 and Pip
+
+If Python 3 and Pip (Python’s package manager) are not installed on your virtual machine, use the following commands to install them:
+
+```
+sudo apt update sudo apt install python3 python3-pip
+```
+
+## Create a Directory for Your Flask App
+
+Navigate to `/var/www/` and create a new directory for your Flask app. For example, if you're setting up a Flask app for **stockastic-ai**, use the following commands:
+
+```
+cd /var/www/ sudo mkdir python-webservice 
+sudo mkdir python-webservice/stockastic-ai 
+cd python-webservice/stockastic-ai
+```
+
+## Set Up a Python Virtual Environment
+
+To keep your Python packages and dependencies isolated for each project, it's recommended to use a virtual environment. Install the `venv` module if it's not already available:
+
+```
+sudo apt install python3-venv
+```
+
+Now create and activate the virtual environment inside the `stockastic-ai` directory:
+
+```
+python3 -m venv venv source venv/bin/activate
+```
+
+
+After running the above command, your shell prompt should change, indicating that you’re now working inside the virtual environment.
+
+## Install Flask in the Virtual Environment
+
+With the virtual environment activated, install Flask using `pip`:
+
+```
+pip install Flask
+```
+
+## Create a Simple Flask App
+
+```
+
+Add the following code to `app.py` to create a simple Flask app:
+
+```python
+from flask import Flask, jsonify
+
+app = Flask(__name__)
+
+@app.route('/')
+def index():
+    return jsonify({'message': 'Welcome to Stockastic-AI!'})
+
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5000)
+```
+
+## Test Your Flask App
+
+To test your Flask app, make sure you’re still in the virtual environment and then run:
+
+```
+python app.py
+```
+
+You should see output indicating that the Flask app is running on http://0.0.0.0:5000/.
+
+## Running Flask in the Background
+To keep your Flask app running in the background, you can use nohup:
+
+```
+nohup python app.py &
+```
